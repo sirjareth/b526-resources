@@ -12,7 +12,7 @@ public class IfStatement {
 
     if (grade >= 90) { // 90 - 100
         remark = "A";
-    } else if (grade >= 80){ // 80 - 89
+    } else if (grade > 80){ // 80 - 89
         remark = "B";
     } else if (grade >= 75) { // 75 - 79
         remark = "C";
