@@ -7,8 +7,11 @@ Students will gain hands-on experience in declaring, initializing, and printing 
 ## Instructions
 
 1. **Setup**
-   - Create a Java file and name it `DataType_Activity.java`.
-   - Inside the file, create a `public class` named `DataType_Activity` matching your filename and include the `main` method.
+  - Create a package named `s02` with a subpackage named `activity` (matching `com.joysistvi.s02.activity`).
+  - Inside the `activity` package, create a class named `DataType_Activity`.
+  - Inside `DataType_Activity`, create a `main` method.
+
+   > **Note:** Make sure your package name (`com.joysistvi.s02.activity`) and class name (`DataType_Activity`) match the exact spelling and casing above so CodeGo automated tests can find and run your code properly.
 
 2. **Declare and Initialize Variables**
    - Inside the `main` method, declare and initialize variables of the following data types:
@@ -34,7 +37,7 @@ Students will gain hands-on experience in declaring, initializing, and printing 
 
 6. **Version Control and Submission**
    - **Git Workflow Reminder:** Before submitting, make sure your local changes are properly uploaded to your remote repository by following the standard Git process (`git add`, `git commit`, and `git push`).
-   - Submit the **main GitHub repository URL** (e.g., `https://github.com/username/repository-name`) to our Google Classroom.
+   - Submit the **main GitHub repository URL** (e.g., `https://github.com/username/repository-name`) to our CodeGo.
 
 ## Sample Output
 
