@@ -45,3 +45,6 @@ public class SwitchStatement {
         System.out.println("Day name   : " + result);
     }
 }
+
+// Pwede: byte, short, int, long, enum, String
+// Bawal: float, double, boolean expression
