@@ -15,14 +15,14 @@ public class SingleDimensionalArray {
         //System.out.println(cars[5]);
 
         // Traverse an array using for loop
-//        for (int i = 0; i < cars.length; i++) {
-//            System.out.println(cars[1]);
-//        }
+        for (int i = 0; i < cars.length; i++) {
+            System.out.println(cars[i]);
+        }
 
         // Traverse an array using for-each loop / enhanced for loop
-//        for (String car : cars) {
-//            System.out.println(car);
-//        }
+        for (String car : cars) {
+            System.out.println(car);
+        }
 
 
         Scanner scanner = new Scanner(System.in);
