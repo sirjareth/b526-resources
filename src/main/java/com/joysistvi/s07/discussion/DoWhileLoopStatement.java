@@ -24,17 +24,17 @@ public class DoWhileLoopStatement {
         System.out.println("0. Exit");
 
         System.out.print("Enter your choice: ");
-        int choice = scanner.nextInt();
+        char choice = scanner.nextLine().charAt(0);
 
         // Modern switch expression: it returns a value that we store in 'message'
         // -> means "if the choice matches, give the value"
         // No 'break' needed
         String message = switch (choice) {
-            case 1 -> "Check balance selected";
-            case 2 -> "Withdraw selected";
-            case 3 -> "Deposit selected";
-            case 0 -> "Exiting.... Thank you.";
-            default -> "Invalid Option";
+            case '1' -> "Check balance selected";
+            case '2' -> "Withdraw selected";
+            case '3' -> "Deposit selected";
+            case '0' -> "Exiting.... Thank you.";
+            default -> "Invalid Option. Please choose from the menu above";
         };
 
         System.out.println(message);

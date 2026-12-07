@@ -14,7 +14,7 @@ public class MultiDimensionalArray {
 //                {"Jupiter", "Saturn", "Uranus"}// 1
 //        };
         System.out.print("Enter size of rows: "); // 5
-        int rowSize = scanner.nextInt();
+        int rowSize = scanner.nextInt(); // 5 rows
 
         System.out.print("Enter size of columns: ");
         int colSize = scanner.nextInt();
