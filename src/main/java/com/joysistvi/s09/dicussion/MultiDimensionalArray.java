@@ -13,9 +13,14 @@ public class MultiDimensionalArray {
 //                {"Mercury", "Earth", "Venus", "Mars"},    // 0
 //                {"Jupiter", "Saturn", "Uranus"}// 1
 //        };
+        System.out.print("Enter size of rows: "); // 5
+        int rowSize = scanner.nextInt();
 
+        System.out.print("Enter size of columns: ");
+        int colSize = scanner.nextInt();
+        scanner.nextLine(); // consume buffer
 
-        String[][] planets = new String[2][4];
+        String[][] planets = new String[rowSize][colSize];
         for (int row = 0; row < planets.length; row++) { // outer loop
             for (int column = 0; column < planets[row].length; column++){ // inner loop
 
