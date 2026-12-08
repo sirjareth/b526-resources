@@ -59,11 +59,7 @@ valueOf(): [your result]
 
 ## Presentation
 
-Choose one of the eight methods and be ready to explain:
-
-- What the method does
-- The example you wrote
-- The result your program displayed
+Prepare to present **all ten methods**. For each method, be ready to explain what it does and walk through your code example and its result. Your trainer may choose which method you will present, so do not prepare only one method.
 
 ## Save, Run, and Submit
 
