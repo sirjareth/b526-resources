@@ -22,7 +22,7 @@ public class LoadRegistrationCLI {
             System.out.println("Invalid USSD code.");
             return;
         }
-
+   
         promptMainMenu();
     }
 
