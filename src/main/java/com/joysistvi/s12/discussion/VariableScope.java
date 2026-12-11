@@ -10,11 +10,14 @@ public class VariableScope {
     static Scanner scanner = new Scanner(System.in);
 
     public static void main(String[] args) {
+        VariableScope obj = new VariableScope();
+        b(); // direct call
+
 
         float grade = 100.0f; // local variable
         // Instantiation Syntax
         // ClassName objectName = new Constructor();
-        VariableScope obj = new VariableScope();
+
         obj.name = "Winter";
         System.out.println(obj.name);
 
@@ -23,6 +26,7 @@ public class VariableScope {
     }
 
     static void printAge(int x){
+
         float temp = 38.5f; // local variable
         VariableScope obj = new VariableScope();
         obj.name = "Fall";
@@ -32,6 +36,7 @@ public class VariableScope {
     }
 
     void blockScope() {
+
         int year = 2026;
         int age = 0;
 
@@ -50,11 +55,29 @@ public class VariableScope {
 
 
     }
+    //
+
+    String fname;
+    void a(){} // instance method
+    static void b(){} // static method
+
+    void c() {
+        a();
+        //System.out.println(fname);
+    }
+    // instance method vs. static method
 
     /*
         Compilation Error
         Runtime Exception
      */
 
+    void casting() {
+        // upcasting
+        int x = 10;
+
+        double y = x;
+        System.out.println(y);
+    }
 
 }
