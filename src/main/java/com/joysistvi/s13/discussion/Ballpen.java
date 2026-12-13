@@ -27,6 +27,11 @@ public class Ballpen {
         this.color = color;
     }
 
+    public Ballpen(String brand) {
+        this.brand = brand;
+
+    }
+
     public String getBrand() {
         return brand;
     }
