@@ -227,7 +227,7 @@ public class Main {
     // [SECTION] ALBUMS CRUD
     static void viewAllAlbums() {
 
-        String query = "SELECT albums.id, albums.name, albums.year, artists.name " +
+        String query = "SELECT albums.id, albums.name, albums.year, artists`.name " +
                 "FROM artists " +
                 "JOIN albums " +
                 "ON artists.id = albums.artist_id";
