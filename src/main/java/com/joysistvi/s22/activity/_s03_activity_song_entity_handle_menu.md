@@ -25,9 +25,13 @@ Use the existing package names and follow the patterns in the other entity modul
 
 Create `Playlist.java` in `com.joysistvi.recordingapp.model`.
 
-- Represent the columns in your existing `playlists` table, including the playlist ID, name, owning user's ID, and archive state where applicable.
+- Declare these private fields:
+  - `int id` — the playlist's ID.
+  - `String name` — the playlist name.
+  - `int userId` — the ID of the user who owns the playlist; this maps to the `user_id` database column.
+  - `boolean archived` — whether the playlist is archived; this maps to the `is_archived` database column.
+- You may also add `String username` if your repository query joins the `users` table and your view displays the owner's username. This field is for display and does not replace `userId`.
 - Add constructors, getters, and setters.
-- You may add a username field if your query joins the `users` table to show the playlist owner.
 
 ## Task 2: Add the Playlist Repository
 
